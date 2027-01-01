@@ -3,6 +3,8 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.amitcis--droid%2Freachrove--mcp-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=reachrove)
 [![ReachRove SEO, AEO & Brand Governance MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.amitcis-droid/reachrove-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.amitcis-droid/reachrove-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/amitcis-droid/reachrove-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-amitcis-droid-reachrove-mcp-ff3d2228/badge.svg)](https://www.tensorblock.co/mcp/servers/github-amitcis-droid-reachrove-mcp-ff3d2228)
+
 
 Official **ReachRove** Streamable HTTP Remote MCP Server (`https://app.reachrove.com/api/mcp`), authenticated via **OAuth 2.1 PKCE (S256) + Dynamic Client Registration (RFC 7591)**.
 
